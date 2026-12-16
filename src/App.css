@@ -1,0 +1,57 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 20px;
+}
+
+.clickable {
+    cursor: pointer;
+}
+
+.colors-a {
+    background-color: #0000ff;
+    color: #ffffff;
+}
+
+.colors-b {
+    background-color: #00ff00;
+    color: #000000;
+}
+
+.city {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.buttons {
+    margin-bottom: 30px;
+}
+
+/* ===== галерея товарів ===== */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: 180px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.card img {
+    width: 140px;
+    height: 140px;
+}
+
+.card h4 {
+    margin: 8px 0 4px;
+    color: #2a9fd6;
+}
+
+.card p {
+    margin: 0;
+}
