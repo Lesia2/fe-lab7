@@ -38,4 +38,4 @@ function App() {
     );
 }
 
-export default App;я
+export default App;
